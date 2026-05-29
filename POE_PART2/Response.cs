@@ -50,6 +50,11 @@ namespace POE_PART2
             Ignoring.Add("have");
             Ignoring.Add("get");
             Ignoring.Add("give");
+            Ignoring.Add("and");
+            Ignoring.Add("or");
+            Ignoring.Add("for");
+            Ignoring.Add("with");
+            Ignoring.Add("to");
         }
 
         public void answers(ArrayList add_answers)
