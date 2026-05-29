@@ -8,6 +8,7 @@ namespace POE_PART2
 {
     internal class Methods
     {
+        // This method removes the keyword from the beginning of the answer.
         public static string CleanAnswer(string fullLine)
         {
             int spaceIndex = fullLine.IndexOf(' ');
