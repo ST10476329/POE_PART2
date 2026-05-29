@@ -359,6 +359,8 @@ namespace POE_PART2
         // displays a message in the ListView with colour
         private void error_method(string name, string message)
         {// start of error method
+         // This method shows messages in different colours:
+         // Green for ChatBot, Red/Orange for User
 
             bool isBot = name.ToLower() == "chatbot";
 
